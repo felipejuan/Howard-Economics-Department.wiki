@@ -1,0 +1,1 @@
+This is where the department wiki is hosted. How this differs from the actual files, I'm not entirely sure. I'm still ironing the kinks, but I think this is where the steps for candidacy are along with maybe some general guidelines of surviving the PhD and Masters. 
