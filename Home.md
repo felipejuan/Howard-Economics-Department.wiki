@@ -1,1 +1,1 @@
-Welcome to the Howard-Economics-Department wiki!
+I always wondered if it's worth considering a Wiki. I've seen some good examples but I never really got around to writing here. It's not a bad idea related to writing about the things in folders in depth but it would be nice to have someone who can actually dedicate time (and where the opportunity cost isn't so high) to take on this task. 
