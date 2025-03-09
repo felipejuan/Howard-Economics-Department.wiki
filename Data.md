@@ -4,3 +4,4 @@ I was on an APPAM yesterday, and data access is in jeopardy. Given the current a
 - [End of Term Web Archive](https://eotarchive.org/)
 - [Find Lost Data](https://findlostdata.org/)
 - [KFF Demographic Data](https://www.kff.org/state-category/demographics-and-the-economy/)
+- [EPI Data Library](https://www.epi.org/data/)
