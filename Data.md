@@ -5,3 +5,5 @@ I was on an APPAM yesterday, and data access is in jeopardy. Given the current a
 - [Find Lost Data](https://findlostdata.org/)
 - [KFF Demographic Data](https://www.kff.org/state-category/demographics-and-the-economy/)
 - [EPI Data Library](https://www.epi.org/data/)
+
+[IPUMS USA data extraction using ipumsr](https://platform.i-guide.io/notebooks/ab5cad39-6d00-43d2-bc51-17fd4e6b98f2)
